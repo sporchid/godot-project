@@ -1,0 +1,417 @@
+[gd_scene load_steps=80 format=3 uid="uid://bqc46kxftkfid"]
+
+[ext_resource type="Texture2D" uid="uid://ug6e6b2avumv" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_000.png" id="1_bhk4t"]
+[ext_resource type="Texture2D" uid="uid://dv4vdnvkmuh2l" path="res://art/enemies/wedding_crasher/attack_01_animation/wedding_crasher_sb_attack_01_000.png" id="1_mf3ro"]
+[ext_resource type="Script" path="res://scripts/wedding_crasher.gd" id="1_wnb40"]
+[ext_resource type="Texture2D" uid="uid://bnvphc1bpo0jq" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_001.png" id="2_e141m"]
+[ext_resource type="Texture2D" uid="uid://c26og56rcjrio" path="res://art/enemies/wedding_crasher/attack_01_animation/wedding_crasher_sb_attack_01_001.png" id="2_ysw74"]
+[ext_resource type="Texture2D" uid="uid://bix0x5se0lr07" path="res://art/enemies/wedding_crasher/attack_01_animation/wedding_crasher_sb_attack_01_002.png" id="3_2ps54"]
+[ext_resource type="Texture2D" uid="uid://vs7bwin3utr8" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_002.png" id="3_4hd67"]
+[ext_resource type="Texture2D" uid="uid://btcefltuhekhx" path="res://art/enemies/wedding_crasher/attack_01_animation/wedding_crasher_sb_attack_01_003.png" id="4_flbqt"]
+[ext_resource type="Texture2D" uid="uid://didj3gokoqubk" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_003.png" id="4_nl80m"]
+[ext_resource type="Texture2D" uid="uid://bunpxf2h4nvur" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_004.png" id="5_2wwj5"]
+[ext_resource type="Texture2D" uid="uid://dyroufaj5clbe" path="res://art/enemies/wedding_crasher/attack_01_animation/wedding_crasher_sb_attack_01_004.png" id="5_fa3nf"]
+[ext_resource type="Texture2D" uid="uid://det5im7srijna" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_005.png" id="6_16p83"]
+[ext_resource type="Texture2D" uid="uid://bsr4wrsw7ptwv" path="res://art/enemies/wedding_crasher/attack_01_animation/wedding_crasher_sb_attack_01_005.png" id="6_gogyn"]
+[ext_resource type="Texture2D" uid="uid://cbwnj5f1l1b0w" path="res://art/enemies/wedding_crasher/attack_01_animation/wedding_crasher_sb_attack_01_006.png" id="7_cqkse"]
+[ext_resource type="Texture2D" uid="uid://6f06k1iijgm7" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_006.png" id="7_yh6wi"]
+[ext_resource type="Texture2D" uid="uid://cq52jfgs0odud" path="res://art/enemies/wedding_crasher/attack_01_animation/wedding_crasher_sb_attack_01_007.png" id="8_pygy5"]
+[ext_resource type="Texture2D" uid="uid://17eibwyeqxgy" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_007.png" id="8_yxsxc"]
+[ext_resource type="Texture2D" uid="uid://b1arp4b0yhjgr" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_008.png" id="9_t8xla"]
+[ext_resource type="Texture2D" uid="uid://b2nqh3kbwqgaf" path="res://art/enemies/wedding_crasher/attack_01_animation/wedding_crasher_sb_attack_01_008.png" id="9_uyjkm"]
+[ext_resource type="Texture2D" uid="uid://cckhqfvltgtod" path="res://art/enemies/wedding_crasher/attack_01_animation/wedding_crasher_sb_attack_01_009.png" id="10_0ix5y"]
+[ext_resource type="Texture2D" uid="uid://41i0tycvp7r0" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_009.png" id="10_w0wo7"]
+[ext_resource type="Texture2D" uid="uid://rn8poaxpg1h4" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_010.png" id="11_tonwo"]
+[ext_resource type="Texture2D" uid="uid://cbtap7go84nu6" path="res://art/enemies/wedding_crasher/attack_02_animation/wedding_crasher_sb_attack_02_000.png" id="11_wyjv6"]
+[ext_resource type="Texture2D" uid="uid://dwgsvwirhvapj" path="res://art/enemies/wedding_crasher/attack_02_animation/wedding_crasher_sb_attack_02_001.png" id="12_2jltb"]
+[ext_resource type="Texture2D" uid="uid://dipl8t5ufunbt" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_011.png" id="12_lkqy6"]
+[ext_resource type="Texture2D" uid="uid://bj18a6oovmlpk" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_012.png" id="13_4dfo6"]
+[ext_resource type="Texture2D" uid="uid://ba3jgdxblt0rf" path="res://art/enemies/wedding_crasher/attack_02_animation/wedding_crasher_sb_attack_02_002.png" id="13_sjeql"]
+[ext_resource type="Texture2D" uid="uid://dj2rfjtb2tkfr" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_013.png" id="14_0g3rf"]
+[ext_resource type="Texture2D" uid="uid://bke7jluojxtcv" path="res://art/enemies/wedding_crasher/attack_02_animation/wedding_crasher_sb_attack_02_003.png" id="14_colgs"]
+[ext_resource type="Texture2D" uid="uid://bh4jqh4fmf36x" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_014.png" id="15_idyvw"]
+[ext_resource type="Texture2D" uid="uid://dsjre3qhoeeff" path="res://art/enemies/wedding_crasher/attack_02_animation/wedding_crasher_sb_attack_02_004.png" id="15_kvbko"]
+[ext_resource type="Texture2D" uid="uid://cix1xhu7d8ty2" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_015.png" id="16_mrua3"]
+[ext_resource type="Texture2D" uid="uid://copnkx1v3c8dd" path="res://art/enemies/wedding_crasher/attack_02_animation/wedding_crasher_sb_attack_02_005.png" id="16_vx40q"]
+[ext_resource type="Texture2D" uid="uid://daysy7x81rr6h" path="res://art/enemies/wedding_crasher/attack_02_animation/wedding_crasher_sb_attack_02_006.png" id="17_1qwsi"]
+[ext_resource type="Texture2D" uid="uid://q3ky3i88s462" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_016.png" id="17_wgkbr"]
+[ext_resource type="Texture2D" uid="uid://ciuga2g4mmic7" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_017.png" id="18_6277k"]
+[ext_resource type="Texture2D" uid="uid://2wmcifl0m0ty" path="res://art/enemies/wedding_crasher/attack_02_animation/wedding_crasher_sb_attack_02_007.png" id="18_th1rw"]
+[ext_resource type="Texture2D" uid="uid://b563p3ej7bo20" path="res://art/enemies/wedding_crasher/attack_02_animation/wedding_crasher_sb_attack_02_008.png" id="19_oqlni"]
+[ext_resource type="Texture2D" uid="uid://tsm70wo08bqp" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_018.png" id="19_wetv4"]
+[ext_resource type="Texture2D" uid="uid://bllahtsy7mvpo" path="res://art/enemies/wedding_crasher/attack_02_animation/wedding_crasher_sb_attack_02_009.png" id="20_0brvo"]
+[ext_resource type="Texture2D" uid="uid://dko2c8n7otmwm" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_019.png" id="20_ex2fj"]
+[ext_resource type="Texture2D" uid="uid://je68d4ssfcj7" path="res://art/enemies/wedding_crasher/attack_03_animation/wedding_crasher_sb_attack_03_000.png" id="21_2xll2"]
+[ext_resource type="Texture2D" uid="uid://debd2mcj7p5jp" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_020.png" id="21_bi7qv"]
+[ext_resource type="Texture2D" uid="uid://cyqjsdv6aefr4" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_021.png" id="22_dhw70"]
+[ext_resource type="Texture2D" uid="uid://ce3riq5rgroad" path="res://art/enemies/wedding_crasher/attack_03_animation/wedding_crasher_sb_attack_03_001.png" id="22_lc4dd"]
+[ext_resource type="Texture2D" uid="uid://dnew0o5yoxg8h" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_022.png" id="23_bq0x8"]
+[ext_resource type="Texture2D" uid="uid://diiolm4muad58" path="res://art/enemies/wedding_crasher/attack_03_animation/wedding_crasher_sb_attack_03_002.png" id="23_fgcft"]
+[ext_resource type="Texture2D" uid="uid://bceg0ns27kt43" path="res://art/enemies/wedding_crasher/attack_03_animation/wedding_crasher_sb_attack_03_003.png" id="24_op3e0"]
+[ext_resource type="Texture2D" uid="uid://0llu2kol5gsw" path="res://art/enemies/wedding_crasher/idle_animation/wedding_crasher_sb_idle_023.png" id="24_wosim"]
+[ext_resource type="Texture2D" uid="uid://bmhw6gbkj2v1" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_000.png" id="25_7cqlj"]
+[ext_resource type="Texture2D" uid="uid://cg3tkxou82x25" path="res://art/enemies/wedding_crasher/attack_03_animation/wedding_crasher_sb_attack_03_004.png" id="25_ejqew"]
+[ext_resource type="Texture2D" uid="uid://dfh0a1udxitva" path="res://art/enemies/wedding_crasher/attack_03_animation/wedding_crasher_sb_attack_03_005.png" id="26_5bcin"]
+[ext_resource type="Texture2D" uid="uid://hlx2eqb6n50i" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_001.png" id="26_ilml3"]
+[ext_resource type="Texture2D" uid="uid://b7qbs02paam4o" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_002.png" id="27_5jvug"]
+[ext_resource type="Texture2D" uid="uid://bgvlix6t2vrnb" path="res://art/enemies/wedding_crasher/attack_03_animation/wedding_crasher_sb_attack_03_006.png" id="27_eupr4"]
+[ext_resource type="Texture2D" uid="uid://djfdyl24ho7hp" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_003.png" id="28_p4a6a"]
+[ext_resource type="Texture2D" uid="uid://cc0o100ti884v" path="res://art/enemies/wedding_crasher/attack_03_animation/wedding_crasher_sb_attack_03_007.png" id="28_p33vq"]
+[ext_resource type="Texture2D" uid="uid://udqedtkeudft" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_004.png" id="29_eybbg"]
+[ext_resource type="Texture2D" uid="uid://cudijxjfnx1ag" path="res://art/enemies/wedding_crasher/attack_03_animation/wedding_crasher_sb_attack_03_008.png" id="29_wbeoc"]
+[ext_resource type="Texture2D" uid="uid://bj2amfbm2rucu" path="res://art/enemies/wedding_crasher/attack_03_animation/wedding_crasher_sb_attack_03_009.png" id="30_n2tu3"]
+[ext_resource type="Texture2D" uid="uid://bo7ugjdh208yy" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_005.png" id="30_thix6"]
+[ext_resource type="Texture2D" uid="uid://b5m37xbac2hk4" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_006.png" id="31_30c8s"]
+[ext_resource type="Texture2D" uid="uid://c368ul1yrot1b" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_007.png" id="32_rxn71"]
+[ext_resource type="Texture2D" uid="uid://chw6xcldv7j5h" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_008.png" id="33_kthn0"]
+[ext_resource type="Texture2D" uid="uid://cyfcyq03wepg1" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_009.png" id="34_ncfc3"]
+[ext_resource type="Texture2D" uid="uid://b54c5uas5p6vg" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_010.png" id="35_4gs35"]
+[ext_resource type="Texture2D" uid="uid://bp7lt1wbe2gc1" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_011.png" id="36_0y1cj"]
+[ext_resource type="Texture2D" uid="uid://dsq4hwl3g8vse" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_012.png" id="37_7owc3"]
+[ext_resource type="Texture2D" uid="uid://b0qogjmcwvhwp" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_013.png" id="38_1mupx"]
+[ext_resource type="Texture2D" uid="uid://m6tw25ahc6i1" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_014.png" id="39_i0usy"]
+[ext_resource type="Texture2D" uid="uid://scoqs7kno4lj" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_015.png" id="40_8tig4"]
+[ext_resource type="Texture2D" uid="uid://dkyj2h2bvp26a" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_016.png" id="41_8uk2e"]
+[ext_resource type="Texture2D" uid="uid://esj2w75cglcf" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_017.png" id="42_l2omy"]
+[ext_resource type="Texture2D" uid="uid://bdgiqr8fofd4u" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_018.png" id="43_nssgm"]
+[ext_resource type="Texture2D" uid="uid://cvww1yduxfgo6" path="res://art/enemies/wedding_crasher/run_animation/wedding_crasher_sb_run_019.png" id="44_iuhf7"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4cyjx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_mf3ro")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ysw74")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_2ps54")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_flbqt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_fa3nf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_gogyn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_cqkse")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_pygy5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_uyjkm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_0ix5y")
+}],
+"loop": false,
+"name": &"attack_01",
+"speed": 16.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_wyjv6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_2jltb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_sjeql")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_colgs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_kvbko")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_vx40q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_1qwsi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_th1rw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_oqlni")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_0brvo")
+}],
+"loop": false,
+"name": &"attack_02",
+"speed": 16.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("21_2xll2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_lc4dd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_fgcft")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_op3e0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_ejqew")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_5bcin")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_eupr4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_p33vq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_wbeoc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_n2tu3")
+}],
+"loop": false,
+"name": &"attack_03",
+"speed": 16.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_wyjv6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_2jltb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_sjeql")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_colgs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_kvbko")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_vx40q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_1qwsi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_th1rw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_oqlni")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_0brvo")
+}],
+"loop": true,
+"name": &"hurt",
+"speed": 16.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_bhk4t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_e141m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_4hd67")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_nl80m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_2wwj5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_16p83")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_yh6wi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_yxsxc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_t8xla")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_w0wo7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_tonwo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_lkqy6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_4dfo6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_0g3rf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_idyvw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_mrua3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_wgkbr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_6277k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_wetv4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_ex2fj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_bi7qv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_dhw70")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_bq0x8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_wosim")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("25_7cqlj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_ilml3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_5jvug")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_p4a6a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_eybbg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_thix6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_30c8s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_rxn71")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_kthn0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_ncfc3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_4gs35")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_0y1cj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_7owc3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_1mupx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_i0usy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_8tig4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_8uk2e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_l2omy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_nssgm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_iuhf7")
+}],
+"loop": true,
+"name": &"run",
+"speed": 20.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6w1gq"]
+size = Vector2(74, 103)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_02wyi"]
+radius = 33.0
+height = 168.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_o254y"]
+radius = 30.0
+height = 120.0
+
+[node name="wedding_crasher" type="CharacterBody2D"]
+z_index = 2
+y_sort_enabled = true
+position = Vector2(543, 431)
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_wnb40")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(-2, -91)
+scale = Vector2(0.202778, 0.202778)
+sprite_frames = SubResource("SpriteFrames_4cyjx")
+animation = &"idle"
+autoplay = "idle"
+speed_scale = 2.0
+metadata/_edit_lock_ = true
+
+[node name="physics_collision" type="CollisionShape2D" parent="."]
+visible = false
+position = Vector2(1, -55)
+shape = SubResource("RectangleShape2D_6w1gq")
+metadata/_edit_lock_ = true
+
+[node name="hitbox" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitbox"]
+visible = false
+position = Vector2(-36, -78)
+shape = SubResource("CapsuleShape2D_02wyi")
+debug_color = Color(0.976471, 0.6, 0.701961, 0.419608)
+metadata/_edit_lock_ = true
+
+[node name="hurtbox" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hurtbox"]
+visible = false
+position = Vector2(-3, -84)
+shape = SubResource("CapsuleShape2D_o254y")
+debug_color = Color(0.909804, 0.6, 0.368627, 0.419608)

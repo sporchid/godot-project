@@ -1,0 +1,18 @@
+[gd_scene load_steps=5 format=3 uid="uid://dqfdne4s807nm"]
+
+[ext_resource type="Script" path="res://scripts/root.gd" id="1_1ogqr"]
+[ext_resource type="Script" path="res://scripts/SceneLoader.gd" id="2_8dcy0"]
+[ext_resource type="Script" path="res://scripts/PlayerStats.gd" id="3_vepsa"]
+[ext_resource type="Script" path="res://scripts/EnemyStats.gd" id="4_qq0r0"]
+
+[node name="root" type="Node"]
+script = ExtResource("1_1ogqr")
+
+[node name="SceneLoader" type="Node" parent="."]
+script = ExtResource("2_8dcy0")
+
+[node name="PlayerStats" type="Node" parent="."]
+script = ExtResource("3_vepsa")
+
+[node name="EnemyStats" type="Node" parent="."]
+script = ExtResource("4_qq0r0")

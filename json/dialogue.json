@@ -1,0 +1,22 @@
+{
+	
+	"a_whimsical_dream_01": [
+		
+		{
+			"id": "a_whimsical_dream_01_01",
+			"text": "It's finally my big day...",
+			"portrait": "res://art/emotes/elly_emotes/elly_dream_emote_excited.png",
+			"textbox": "res://art/ui_stuff/textboxes/text_elly_sb.png",
+		},
+		
+		{
+			"id": "a_whimsical_dream_01_02",
+			"text": "My husband...he's right up ahead.",
+			"portrait": "res://art/emotes/elly_emotes/elly_dream_emote_excited.png",
+			"textbox": "res://art/ui_stuff/textboxes/text_elly_sb.png",
+		},
+		
+	],
+	
+	
+}

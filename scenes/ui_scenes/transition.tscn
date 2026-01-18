@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://dwyka0v3d0vfv"]
+
+[ext_resource type="Script" path="res://scripts/transition.gd" id="1_cm71j"]
+
+[node name="transition" type="CanvasLayer"]
+script = ExtResource("1_cm71j")
+
+[node name="FadeRect" type="ColorRect" parent="."]
+offset_left = -205.0
+offset_top = -186.0
+offset_right = 1472.0
+offset_bottom = 819.0
+color = Color(0.152941, 0.152941, 0.152941, 1)
+metadata/_edit_lock_ = true

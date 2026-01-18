@@ -1,0 +1,195 @@
+[gd_scene load_steps=14 format=3 uid="uid://bxd1234arybmn"]
+
+[ext_resource type="Texture2D" uid="uid://cbvspfrncfoc7" path="res://art/ui_stuff/desk.png" id="1_0tcu0"]
+[ext_resource type="Script" path="res://scripts/main_menu.gd" id="1_l6asb"]
+[ext_resource type="Texture2D" uid="uid://f2mkuxf8y663" path="res://art/ui_stuff/book_01.png" id="2_vrk5f"]
+[ext_resource type="Texture2D" uid="uid://dloqkrdg8wh3" path="res://art/ui_stuff/book_02.png" id="3_gj0fn"]
+[ext_resource type="Texture2D" uid="uid://c10ir1bdrw2mh" path="res://art/ui_stuff/book_03.png" id="4_x4si5"]
+[ext_resource type="Texture2D" uid="uid://c2iog0784m4hf" path="res://art/ui_stuff/book_04.png" id="5_x8hjd"]
+[ext_resource type="Texture2D" uid="uid://4mwj6s8q3lyc" path="res://art/ui_stuff/wedding_picture.png" id="6_5ssjb"]
+[ext_resource type="Texture2D" uid="uid://ckwjoo2fwrx6l" path="res://art/ui_stuff/flower_02.png" id="7_p0afi"]
+[ext_resource type="Texture2D" uid="uid://cfwb6avgokd34" path="res://art/ui_stuff/flower_01.png" id="8_vo2qj"]
+[ext_resource type="Texture2D" uid="uid://by7uhmnhuv84g" path="res://art/ui_stuff/heal_new.png" id="9_71sth"]
+[ext_resource type="FontFile" uid="uid://ce5umjhsiqsut" path="res://fonts/Valentine-Regular.ttf" id="10_wmj6y"]
+
+[sub_resource type="Gradient" id="Gradient_f2rm8"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_bfyvx"]
+gradient = SubResource("Gradient_f2rm8")
+fill = 1
+fill_from = Vector2(0.504587, 0.504587)
+fill_to = Vector2(0.798165, 0.233945)
+
+[node name="main_menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l6asb")
+
+[node name="DirectionalLight2D" type="DirectionalLight2D" parent="."]
+color = Color(1, 0.717647, 0.741176, 1)
+energy = 0.5
+blend_mode = 2
+
+[node name="decoration" type="Node2D" parent="."]
+
+[node name="Desk" type="Sprite2D" parent="decoration"]
+position = Vector2(574, 323)
+texture = ExtResource("1_0tcu0")
+
+[node name="Book01" type="Sprite2D" parent="decoration"]
+position = Vector2(607.315, 320.625)
+scale = Vector2(0.380904, 0.380904)
+texture = ExtResource("2_vrk5f")
+
+[node name="Book02" type="Sprite2D" parent="decoration"]
+visible = false
+position = Vector2(607.315, 320.625)
+scale = Vector2(0.380904, 0.380904)
+texture = ExtResource("3_gj0fn")
+
+[node name="Book03" type="Sprite2D" parent="decoration"]
+visible = false
+position = Vector2(607.315, 320.625)
+scale = Vector2(0.380904, 0.380904)
+texture = ExtResource("4_x4si5")
+
+[node name="Book04" type="Sprite2D" parent="decoration"]
+visible = false
+position = Vector2(607.315, 320.625)
+scale = Vector2(0.380904, 0.380904)
+texture = ExtResource("5_x8hjd")
+
+[node name="WeddingPicture" type="Sprite2D" parent="decoration"]
+position = Vector2(863, 310)
+rotation = 0.0464907
+scale = Vector2(0.27006, 0.27006)
+texture = ExtResource("6_5ssjb")
+
+[node name="Flower02" type="Sprite2D" parent="decoration"]
+position = Vector2(162, 461)
+rotation = -0.442707
+scale = Vector2(0.309052, 0.309052)
+texture = ExtResource("7_p0afi")
+flip_h = true
+
+[node name="Flower03" type="Sprite2D" parent="decoration"]
+position = Vector2(330, 560)
+rotation = 0.0392326
+scale = Vector2(0.197666, 0.197666)
+texture = ExtResource("7_p0afi")
+
+[node name="Flower01" type="Sprite2D" parent="decoration"]
+position = Vector2(244, 543)
+rotation = -0.0803636
+scale = Vector2(0.356349, 0.356349)
+texture = ExtResource("8_vo2qj")
+
+[node name="Flower04" type="Sprite2D" parent="decoration"]
+position = Vector2(1117, 189)
+rotation = 3.08557
+scale = Vector2(0.309052, 0.309052)
+texture = ExtResource("7_p0afi")
+flip_h = true
+
+[node name="Flower05" type="Sprite2D" parent="decoration"]
+position = Vector2(962, 47)
+rotation = -2.71568
+scale = Vector2(0.197666, 0.197666)
+texture = ExtResource("7_p0afi")
+
+[node name="Flower06" type="Sprite2D" parent="decoration"]
+position = Vector2(1023, 76)
+rotation = -2.83527
+scale = Vector2(0.356349, 0.356349)
+texture = ExtResource("8_vo2qj")
+
+[node name="HealNew" type="Sprite2D" parent="decoration"]
+position = Vector2(194, 92)
+rotation = -0.351037
+scale = Vector2(0.0692046, 0.0692046)
+texture = ExtResource("9_71sth")
+
+[node name="HealNew2" type="Sprite2D" parent="decoration"]
+position = Vector2(1038, 574)
+rotation = 0.364857
+scale = Vector2(0.0692046, 0.0692046)
+texture = ExtResource("9_71sth")
+
+[node name="PointLight2D" type="PointLight2D" parent="decoration"]
+position = Vector2(609, 308)
+scale = Vector2(21.875, 13.2812)
+color = Color(1, 0.698039, 0.67451, 1)
+energy = 0.3
+texture = SubResource("GradientTexture2D_bfyvx")
+metadata/_edit_lock_ = true
+
+[node name="new_game" type="Button" parent="."]
+layout_mode = 0
+offset_left = 201.0
+offset_top = 146.0
+offset_right = 584.0
+offset_bottom = 212.0
+theme_override_colors/font_color = Color(0.572549, 0.145098, 0.309804, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 0.101961, 0.207843, 1)
+theme_override_colors/font_focus_color = Color(0.999962, 0.101512, 0.209465, 1)
+theme_override_fonts/font = ExtResource("10_wmj6y")
+theme_override_font_sizes/font_size = 60
+text = "New Game"
+flat = true
+
+[node name="load_game" type="Button" parent="."]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 224.0
+offset_right = 583.0
+offset_bottom = 290.0
+theme_override_colors/font_color = Color(0.572549, 0.145098, 0.309804, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 0.101961, 0.207843, 1)
+theme_override_colors/font_focus_color = Color(0.999962, 0.101512, 0.209465, 1)
+theme_override_fonts/font = ExtResource("10_wmj6y")
+theme_override_font_sizes/font_size = 60
+text = "Load Game"
+flat = true
+
+[node name="options" type="Button" parent="."]
+layout_mode = 0
+offset_left = 185.0
+offset_top = 301.0
+offset_right = 568.0
+offset_bottom = 367.0
+theme_override_colors/font_color = Color(0.572549, 0.145098, 0.309804, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 0.101961, 0.207843, 1)
+theme_override_colors/font_focus_color = Color(0.999962, 0.101512, 0.209465, 1)
+theme_override_fonts/font = ExtResource("10_wmj6y")
+theme_override_font_sizes/font_size = 60
+text = "Options"
+flat = true
+
+[node name="shutdown" type="Button" parent="."]
+layout_mode = 0
+offset_left = 220.0
+offset_top = 382.0
+offset_right = 603.0
+offset_bottom = 448.0
+theme_override_colors/font_color = Color(0.572549, 0.145098, 0.309804, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 0.101961, 0.207843, 1)
+theme_override_colors/font_focus_color = Color(0.999962, 0.101512, 0.209465, 1)
+theme_override_fonts/font = ExtResource("10_wmj6y")
+theme_override_font_sizes/font_size = 60
+text = "Shutdown"
+flat = true
+
+[node name="Marker2D" type="Marker2D" parent="."]
+position = Vector2(604, 266)
+gizmo_extents = 20.0
+
+[connection signal="pressed" from="new_game" to="." method="_on_new_game_pressed"]

@@ -1,0 +1,895 @@
+[gd_scene load_steps=114 format=3 uid="uid://bgdxeaf1j0pki"]
+
+[ext_resource type="Texture2D" uid="uid://bvcfipv4yvukm" path="res://art/beginning_cutscene/church_outside_sb_01.png" id="1_d30i3"]
+[ext_resource type="Script" path="res://scripts/beginning_cutscene.gd" id="1_fu7r4"]
+[ext_resource type="Texture2D" uid="uid://biunbalvfu3a2" path="res://art/beginning_cutscene/church_outside_sb_03.png" id="1_vsu4j"]
+[ext_resource type="Texture2D" uid="uid://cro4mb3kvm2ui" path="res://art/dream_church/dream_church_sb_02.png" id="3_10jw8"]
+[ext_resource type="Shader" path="res://shaders/glisten.gdshader" id="4_da34x"]
+[ext_resource type="Shader" path="res://shaders/dust.gdshader" id="5_6bkjo"]
+[ext_resource type="Texture2D" uid="uid://te0yfr40falg" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_000.png" id="6_dxoka"]
+[ext_resource type="Texture2D" uid="uid://bs61rpn4shmjq" path="res://art/beginning_cutscene/church_outside_sb_02.png" id="6_jyoi3"]
+[ext_resource type="Texture2D" uid="uid://bfafqc5pjl4t4" path="res://art/dream_church/watercolor_01.png" id="6_nn3u5"]
+[ext_resource type="Texture2D" uid="uid://bf87oempm31og" path="res://art/dream_church/watercolor_02.png" id="7_7pkqg"]
+[ext_resource type="Texture2D" uid="uid://dyihx30iwcg44" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_001.png" id="7_i2eim"]
+[ext_resource type="Texture2D" uid="uid://o45d2rqhev8y" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_002.png" id="8_a85da"]
+[ext_resource type="Texture2D" uid="uid://dco1n3sv2y0uw" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_003.png" id="9_8cl6l"]
+[ext_resource type="Texture2D" uid="uid://cgkh8nkcb8wm1" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_004.png" id="10_okmod"]
+[ext_resource type="Texture2D" uid="uid://dhn6ou3jswuqy" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_005.png" id="11_7oh61"]
+[ext_resource type="Texture2D" uid="uid://c8ex4uhy8gi8u" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_006.png" id="12_kukmq"]
+[ext_resource type="Texture2D" uid="uid://ca60xx38cap11" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_007.png" id="13_iduuw"]
+[ext_resource type="Texture2D" uid="uid://c05q7im1ugdhg" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_008.png" id="14_myw58"]
+[ext_resource type="Texture2D" uid="uid://c4db765ak2a2i" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_009.png" id="15_ofut1"]
+[ext_resource type="Texture2D" uid="uid://bvwjks5rl0l3a" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_010.png" id="16_s3n14"]
+[ext_resource type="Texture2D" uid="uid://cp0csrswk1hew" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_011.png" id="17_es85h"]
+[ext_resource type="Texture2D" uid="uid://bf18kfhxglqpl" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_012.png" id="18_paiaj"]
+[ext_resource type="Texture2D" uid="uid://daejd0wcmixh3" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_013.png" id="19_1wfwe"]
+[ext_resource type="Texture2D" uid="uid://dfbwdwq5nwti6" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_014.png" id="20_o5omd"]
+[ext_resource type="Texture2D" uid="uid://iyltpdy65p4j" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_015.png" id="21_l11vo"]
+[ext_resource type="Texture2D" uid="uid://dk6yc6rohssa2" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_016.png" id="22_lihfy"]
+[ext_resource type="Texture2D" uid="uid://bhxoqo6ayl5k7" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_017.png" id="23_ipqd6"]
+[ext_resource type="Texture2D" uid="uid://cmerkgl1qt3r7" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_018.png" id="24_mwvw0"]
+[ext_resource type="Texture2D" uid="uid://b2wnx33hdrvgk" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_019.png" id="25_3s48l"]
+[ext_resource type="Texture2D" uid="uid://6ir5oyuo6gkw" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_020.png" id="26_f6woc"]
+[ext_resource type="Texture2D" uid="uid://cxc6c7sa27a7s" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_021.png" id="27_h4j1t"]
+[ext_resource type="Texture2D" uid="uid://bc07g4f8y2dcx" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_022.png" id="28_ad5ut"]
+[ext_resource type="Texture2D" uid="uid://bb7yya6p21xlq" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_023.png" id="29_t66i8"]
+[ext_resource type="Texture2D" uid="uid://drrnkhiqa1h80" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_024.png" id="30_kyhbh"]
+[ext_resource type="Texture2D" uid="uid://dglapjydpofl7" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_025.png" id="31_3jbdm"]
+[ext_resource type="Texture2D" uid="uid://brn53fe5ne7qp" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_026.png" id="32_b1wpl"]
+[ext_resource type="Texture2D" uid="uid://dx2axp77kqb04" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_027.png" id="33_poxyk"]
+[ext_resource type="Texture2D" uid="uid://5yi41lnyfepe" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_028.png" id="34_n2ulo"]
+[ext_resource type="Texture2D" uid="uid://d0hjgxs0fkcq7" path="res://art/beginning_cutscene/elly_01/church_sb_elly_01_029.png" id="35_qvw2n"]
+[ext_resource type="Texture2D" uid="uid://d4c3ogf01m26g" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_000.png" id="37_pid5w"]
+[ext_resource type="Texture2D" uid="uid://88bp4bemsje6" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_001.png" id="38_njg65"]
+[ext_resource type="Texture2D" uid="uid://c17u5qo3krlsr" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_002.png" id="39_rufk4"]
+[ext_resource type="Texture2D" uid="uid://dqitbloj2xde1" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_003.png" id="40_pcfjn"]
+[ext_resource type="Texture2D" uid="uid://bhmlhovrpgjiw" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_004.png" id="41_w7he4"]
+[ext_resource type="Texture2D" uid="uid://dgvwk0cfjyo8u" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_005.png" id="42_atyma"]
+[ext_resource type="Texture2D" uid="uid://bju85245n2ed1" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_006.png" id="43_q2t7h"]
+[ext_resource type="Texture2D" uid="uid://t86u0y8mnwde" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_007.png" id="44_g10u5"]
+[ext_resource type="Texture2D" uid="uid://b1qqwpuf6yhk5" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_008.png" id="45_ie8h6"]
+[ext_resource type="Texture2D" uid="uid://b5aclibtme7df" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_009.png" id="46_vl7xv"]
+[ext_resource type="Texture2D" uid="uid://dpe07v6rlakj6" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_010.png" id="47_8i2ix"]
+[ext_resource type="Texture2D" uid="uid://cfdhs2avhkrlk" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_011.png" id="48_ljeyf"]
+[ext_resource type="Texture2D" uid="uid://bbu3fkrbdx0ph" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_012.png" id="49_dyj7w"]
+[ext_resource type="Texture2D" uid="uid://yieq6g3w5b10" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_013.png" id="50_eg1ay"]
+[ext_resource type="Texture2D" uid="uid://tfochwxa5t6y" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_014.png" id="51_ion40"]
+[ext_resource type="Texture2D" uid="uid://dqhtky10g3fp6" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_015.png" id="52_abilk"]
+[ext_resource type="Texture2D" uid="uid://kmfymrmt0niy" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_016.png" id="53_r04ct"]
+[ext_resource type="Texture2D" uid="uid://cjw5s00n6qrik" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_017.png" id="54_n5ges"]
+[ext_resource type="Texture2D" uid="uid://dv7fib1vnktvp" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_018.png" id="55_hgrpx"]
+[ext_resource type="Texture2D" uid="uid://bu7ftuswcu4nt" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_019.png" id="56_3ygkh"]
+[ext_resource type="Texture2D" uid="uid://c6dcb68cye478" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_020.png" id="57_k56mt"]
+[ext_resource type="Texture2D" uid="uid://div667wmulfk5" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_021.png" id="58_dgkht"]
+[ext_resource type="Texture2D" uid="uid://ds4ufxyku1uga" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_022.png" id="59_4s56e"]
+[ext_resource type="Texture2D" uid="uid://dfoqdbt4s107y" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_023.png" id="60_mfxv2"]
+[ext_resource type="Texture2D" uid="uid://cr5fcnar058ug" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_024.png" id="61_jdwa7"]
+[ext_resource type="Texture2D" uid="uid://b057ke8rstb2y" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_025.png" id="62_0yl86"]
+[ext_resource type="Texture2D" uid="uid://bs5u6upybedrm" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_026.png" id="63_t8sgl"]
+[ext_resource type="Texture2D" uid="uid://d1nt3npilws45" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_027.png" id="64_mhfj5"]
+[ext_resource type="Texture2D" uid="uid://dc7r0pn5wo0of" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_028.png" id="65_abukd"]
+[ext_resource type="Texture2D" uid="uid://p5bsxt4xswpt" path="res://art/beginning_cutscene/elly_02/church_sb_elly_02_029.png" id="66_rfb5t"]
+[ext_resource type="Texture2D" uid="uid://l75lsyfpie5c" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_000.png" id="69_0hg0t"]
+[ext_resource type="Texture2D" uid="uid://dapxqyctfgu3o" path="res://art/beginning_cutscene/church_outside_sb_04.png" id="69_7mbft"]
+[ext_resource type="Texture2D" uid="uid://dn684h1tbh44w" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_001.png" id="70_sehtd"]
+[ext_resource type="Texture2D" uid="uid://b8y6vxj31kpt3" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_002.png" id="71_x5rvf"]
+[ext_resource type="Texture2D" uid="uid://bve37w6uknuca" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_003.png" id="72_aa6kw"]
+[ext_resource type="Texture2D" uid="uid://2fyfvp4bgqwi" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_004.png" id="73_dfeow"]
+[ext_resource type="Texture2D" uid="uid://bkihrici7rj8t" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_005.png" id="74_o73nt"]
+[ext_resource type="Texture2D" uid="uid://0ixeelp650jw" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_006.png" id="75_2e3t7"]
+[ext_resource type="Texture2D" uid="uid://dxl8nmjkau6ub" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_007.png" id="76_jv5fn"]
+[ext_resource type="Texture2D" uid="uid://c2b8r6ya2ebws" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_008.png" id="77_wx70e"]
+[ext_resource type="Texture2D" uid="uid://wa0mwmjmwkf" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_009.png" id="78_bbi52"]
+[ext_resource type="Texture2D" uid="uid://dq68vwkwyc4oi" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_010.png" id="79_c8tj7"]
+[ext_resource type="Texture2D" uid="uid://br63xybyn6ivx" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_011.png" id="80_aug0s"]
+[ext_resource type="Texture2D" uid="uid://bot3u64yktopr" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_012.png" id="81_1ql85"]
+[ext_resource type="Texture2D" uid="uid://c6n4h3m6bd7bf" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_013.png" id="82_xfnci"]
+[ext_resource type="Texture2D" uid="uid://dnxqtsfhotwov" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_014.png" id="83_7mdoy"]
+[ext_resource type="Texture2D" uid="uid://cn5qc8usd6nj3" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_015.png" id="84_bxwxj"]
+[ext_resource type="Texture2D" uid="uid://frg55koegsyc" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_016.png" id="85_7rug3"]
+[ext_resource type="Texture2D" uid="uid://c4g3renslcrgo" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_017.png" id="86_5afgw"]
+[ext_resource type="Texture2D" uid="uid://cq4qwboc1j4t4" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_018.png" id="87_1ovx8"]
+[ext_resource type="Texture2D" uid="uid://i4osmgjox24e" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_019.png" id="88_yeonr"]
+[ext_resource type="Texture2D" uid="uid://de23rw4f7ptu4" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_020.png" id="89_njs35"]
+[ext_resource type="Texture2D" uid="uid://nr8qeklx1irv" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_021.png" id="90_k7rh8"]
+[ext_resource type="Texture2D" uid="uid://bc2t065rhhlym" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_022.png" id="91_j7pmu"]
+[ext_resource type="Texture2D" uid="uid://br5ukby3svudx" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_023.png" id="92_q35xn"]
+[ext_resource type="Texture2D" uid="uid://c3yy85tm6kxgo" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_024.png" id="93_iib48"]
+[ext_resource type="Texture2D" uid="uid://mck6drk0i6o8" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_025.png" id="94_h1khx"]
+[ext_resource type="Texture2D" uid="uid://ccrsxdv0wj3gp" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_026.png" id="95_whxlp"]
+[ext_resource type="Texture2D" uid="uid://bgy2mjud2o7va" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_027.png" id="96_j308d"]
+[ext_resource type="Texture2D" uid="uid://c4s7dqrehctrg" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_028.png" id="97_tt4ch"]
+[ext_resource type="Texture2D" uid="uid://1lpsx8y4ssgn" path="res://art/beginning_cutscene/elly_03/church_sb_elly_03_029.png" id="98_vt0eo"]
+[ext_resource type="Texture2D" uid="uid://b7mqthw56a8x" path="res://art/beginning_cutscene/church_outside_elly_04.png" id="101_t8fjk"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hot01"]
+shader = ExtResource("4_da34x")
+shader_parameter/radius = 200.0
+shader_parameter/light_color = Color(0.980392, 0.835294, 0.815686, 1)
+shader_parameter/glisten_intensity = 0.3
+shader_parameter/glisten_speed = 2.0
+shader_parameter/noise_scale = 5.0
+shader_parameter/opacity = 0.7
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pj4lk"]
+shader = ExtResource("5_6bkjo")
+shader_parameter/time_factor = 1.0
+shader_parameter/size_factor = 2.0
+shader_parameter/fade_factor = 0.2
+
+[sub_resource type="Animation" id="Animation_0fp5w"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("church_01:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("church_01:self_modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("stairs_01:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("stairs_01:self_modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("cutscene_camera:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(638, -10)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("cutscene_camera:zoom")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("elly_03:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(613.75, 1037.83)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("ColorRect2:modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("ColorRect2:self_modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_jf55p"]
+resource_name = "church_01_fadein"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("church_01:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("church_01:self_modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("stairs_01:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("stairs_01:self_modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_ug8ty"]
+resource_name = "camera_pan_down"
+length = 4.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("cutscene_camera:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(638, -10), Vector2(638, 837)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("cutscene_camera:zoom")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.9, 0.9)]
+}
+
+[sub_resource type="Animation" id="Animation_w7m7a"]
+resource_name = "go_upstairs"
+length = 4.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("cutscene_camera:zoom")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.9, 0.9)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("cutscene_camera:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(638, 837), Vector2(1102, 401)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("elly_03:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(613.75, 1037.83), Vector2(1047, 597)]
+}
+
+[sub_resource type="Animation" id="Animation_2ixr0"]
+resource_name = "pan_out_02"
+length = 4.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("cutscene_camera:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(651, 207), Vector2(669, 124)]
+}
+
+[sub_resource type="Animation" id="Animation_16urt"]
+resource_name = "fade_out_scene"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect2:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ColorRect2:self_modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vlgnj"]
+_data = {
+"RESET": SubResource("Animation_0fp5w"),
+"camera_pan_down": SubResource("Animation_ug8ty"),
+"church_01_fadein": SubResource("Animation_jf55p"),
+"fade_out_scene": SubResource("Animation_16urt"),
+"go_upstairs": SubResource("Animation_w7m7a"),
+"pan_out_02": SubResource("Animation_2ixr0")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vev6o"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_dxoka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_i2eim")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_a85da")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_8cl6l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_okmod")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_7oh61")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_kukmq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_iduuw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_myw58")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ofut1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_s3n14")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_es85h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_paiaj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_1wfwe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_o5omd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_l11vo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_lihfy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_ipqd6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_mwvw0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_3s48l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_f6woc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_h4j1t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_ad5ut")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_t66i8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_kyhbh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_3jbdm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_b1wpl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_poxyk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_n2ulo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_qvw2n")
+}],
+"loop": true,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2o5ml"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("37_pid5w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_njg65")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_rufk4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_pcfjn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_w7he4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_atyma")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_q2t7h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_g10u5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_ie8h6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_vl7xv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_8i2ix")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_ljeyf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_dyj7w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_eg1ay")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_ion40")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_abilk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_r04ct")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_n5ges")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_hgrpx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_3ygkh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_k56mt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_dgkht")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_4s56e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_mfxv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_jdwa7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_0yl86")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_t8sgl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_mhfj5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_abukd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_rfb5t")
+}],
+"loop": true,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_t37uw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("69_0hg0t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_sehtd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_x5rvf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_aa6kw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_dfeow")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_o73nt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_2e3t7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_jv5fn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_wx70e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_bbi52")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_c8tj7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_aug0s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_1ql85")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_xfnci")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_7mdoy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_bxwxj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_7rug3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_5afgw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_1ovx8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_yeonr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_njs35")
+}, {
+"duration": 1.0,
+"texture": ExtResource("90_k7rh8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91_j7pmu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92_q35xn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_iib48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("94_h1khx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("95_whxlp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("96_j308d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("97_tt4ch")
+}, {
+"duration": 1.0,
+"texture": ExtResource("98_vt0eo")
+}],
+"loop": true,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="beginning_cutscene" type="Node2D"]
+script = ExtResource("1_fu7r4")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -257.0
+offset_top = -549.0
+offset_right = 1449.0
+offset_bottom = 1564.0
+color = Color(0.980392, 0.823529, 0.803922, 1)
+metadata/_edit_lock_ = true
+
+[node name="cutscene_camera" type="Camera2D" parent="."]
+z_index = 3
+y_sort_enabled = true
+position = Vector2(638, -10)
+
+[node name="stairs_01" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0)
+self_modulate = Color(1, 1, 1, 0)
+position = Vector2(648.5, 602.38)
+scale = Vector2(0.532577, 0.359004)
+texture = ExtResource("1_vsu4j")
+metadata/_edit_lock_ = true
+
+[node name="stairs_02" type="Sprite2D" parent="."]
+position = Vector2(650, 1168)
+scale = Vector2(0.531479, 0.359004)
+texture = ExtResource("1_vsu4j")
+metadata/_edit_lock_ = true
+
+[node name="mountains_01" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(641, 771)
+scale = Vector2(0.54248, 0.54248)
+texture = ExtResource("3_10jw8")
+metadata/_edit_lock_ = true
+
+[node name="mountains_02" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(2105, 781)
+scale = Vector2(0.54248, 0.54248)
+texture = ExtResource("3_10jw8")
+metadata/_edit_lock_ = true
+
+[node name="smoke2" type="Sprite2D" parent="."]
+material = SubResource("ShaderMaterial_hot01")
+position = Vector2(594, 219)
+scale = Vector2(1.15447, 0.644346)
+texture = ExtResource("1_vsu4j")
+metadata/_edit_lock_ = true
+
+[node name="church_01" type="Sprite2D" parent="."]
+self_modulate = Color(1, 1, 1, 0)
+position = Vector2(650.5, 111.5)
+scale = Vector2(0.5194, 0.492676)
+texture = ExtResource("1_d30i3")
+metadata/_edit_lock_ = true
+
+[node name="church_02" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(650.5, 111.5)
+scale = Vector2(0.5194, 0.492676)
+texture = ExtResource("6_jyoi3")
+metadata/_edit_lock_ = true
+
+[node name="Watercolor01" type="Sprite2D" parent="."]
+visible = false
+modulate = Color(1, 1, 1, 0.419608)
+position = Vector2(604, 375)
+scale = Vector2(0.540039, 0.540039)
+texture = ExtResource("6_nn3u5")
+
+[node name="Watercolor02" type="Sprite2D" parent="."]
+visible = false
+modulate = Color(1, 1, 1, 0.4)
+position = Vector2(915, 166)
+scale = Vector2(0.540039, 0.540039)
+texture = ExtResource("6_nn3u5")
+
+[node name="Watercolor03" type="Sprite2D" parent="."]
+visible = false
+modulate = Color(1, 1, 1, 0.211765)
+position = Vector2(285, 151)
+scale = Vector2(0.675293, 0.675293)
+texture = ExtResource("7_7pkqg")
+
+[node name="Watercolor04" type="Sprite2D" parent="."]
+visible = false
+modulate = Color(1, 1, 1, 0.219608)
+position = Vector2(1196, 60)
+scale = Vector2(0.675293, 0.675293)
+texture = ExtResource("7_7pkqg")
+flip_h = true
+flip_v = true
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="."]
+z_index = 4
+y_sort_enabled = true
+material = SubResource("ShaderMaterial_pj4lk")
+position = Vector2(12, -313)
+amount = 36
+lifetime = 100.0
+gravity = Vector2(20, 20)
+initial_velocity_max = 60.61
+angular_velocity_max = 72.73
+scale_amount_min = 2.0
+scale_amount_max = 2.0
+
+[node name="CPUParticles2D2" type="CPUParticles2D" parent="."]
+z_index = 4
+y_sort_enabled = true
+material = SubResource("ShaderMaterial_pj4lk")
+position = Vector2(13, -208)
+amount = 36
+lifetime = 100.0
+gravity = Vector2(20, 20)
+initial_velocity_max = 60.61
+angular_velocity_max = 72.73
+scale_amount_min = 2.0
+scale_amount_max = 2.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_vlgnj")
+}
+
+[node name="elly_01" type="AnimatedSprite2D" parent="."]
+position = Vector2(644, 916)
+scale = Vector2(0.665278, 0.665278)
+sprite_frames = SubResource("SpriteFrames_vev6o")
+autoplay = "default"
+metadata/_edit_lock_ = true
+
+[node name="smoke" type="Sprite2D" parent="."]
+material = SubResource("ShaderMaterial_hot01")
+position = Vector2(651, 1425.41)
+scale = Vector2(1.15447, 0.569732)
+texture = ExtResource("1_vsu4j")
+metadata/_edit_lock_ = true
+
+[node name="elly_02" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(629, 887)
+scale = Vector2(0.718055, 0.718055)
+sprite_frames = SubResource("SpriteFrames_2o5ml")
+autoplay = "default"
+frame = 13
+frame_progress = 0.810367
+
+[node name="elly_03" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(613.75, 1037.83)
+scale = Vector2(0.747917, 0.747917)
+sprite_frames = SubResource("SpriteFrames_t37uw")
+autoplay = "default"
+frame = 29
+frame_progress = 0.379235
+flip_h = true
+
+[node name="stairs_03" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(535.166, 1480.5)
+scale = Vector2(0.437988, 0.437988)
+texture = ExtResource("69_7mbft")
+
+[node name="stairs_04" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(1358.17, 605.5)
+scale = Vector2(0.437988, 0.437988)
+texture = ExtResource("69_7mbft")
+
+[node name="stairs_05" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(1673.17, 1487.5)
+scale = Vector2(0.428711, 0.428711)
+texture = ExtResource("1_vsu4j")
+
+[node name="elly_04" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(681, 255)
+scale = Vector2(0.101807, 0.101807)
+texture = ExtResource("101_t8fjk")
+metadata/_edit_lock_ = true
+
+[node name="ColorRect2" type="ColorRect" parent="."]
+modulate = Color(1, 1, 1, 0)
+self_modulate = Color(1, 1, 1, 0)
+offset_left = -321.0
+offset_top = -586.0
+offset_right = 1567.0
+offset_bottom = 1574.0
+color = Color(0.999999, 0.826226, 0.810564, 1)
+metadata/_edit_lock_ = true
+
+[node name="Marker2D" type="Marker2D" parent="."]
+position = Vector2(208, 60)
+gizmo_extents = 20.0

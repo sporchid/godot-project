@@ -1,0 +1,343 @@
+[gd_scene load_steps=61 format=3 uid="uid://dimto7uxmgkrt"]
+
+[ext_resource type="Texture2D" uid="uid://bd4r3gqp5qqwr" path="res://art/ui_stuff/title/title_background.png" id="1_nd48o"]
+[ext_resource type="Script" path="res://scripts/title_screen.gd" id="1_uytce"]
+[ext_resource type="Texture2D" uid="uid://cvkv60pe2xps5" path="res://art/ui_stuff/title/sigil_elly.png" id="2_3mmyp"]
+[ext_resource type="Texture2D" uid="uid://bfafqc5pjl4t4" path="res://art/dream_church/watercolor_01.png" id="2_ibm50"]
+[ext_resource type="Texture2D" uid="uid://67vvep0mjovt" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_000.png" id="2_y0hpg"]
+[ext_resource type="Texture2D" uid="uid://bvq5okwq2nvaf" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_001.png" id="3_60uir"]
+[ext_resource type="Texture2D" uid="uid://bf87oempm31og" path="res://art/dream_church/watercolor_02.png" id="3_o85xi"]
+[ext_resource type="Texture2D" uid="uid://bmvdpe81h4q4s" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_002.png" id="4_khinw"]
+[ext_resource type="Texture2D" uid="uid://d1rv0okjp3lod" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_003.png" id="5_gyumn"]
+[ext_resource type="Texture2D" uid="uid://di4vwctql5pai" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_004.png" id="6_cfc2q"]
+[ext_resource type="Texture2D" uid="uid://g5t8vlra3s8h" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_005.png" id="7_jf6yu"]
+[ext_resource type="Texture2D" uid="uid://cp7ds2h0jq2cd" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_006.png" id="8_lbv4k"]
+[ext_resource type="Texture2D" uid="uid://dpddwjvuu3xlq" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_007.png" id="9_bg356"]
+[ext_resource type="Texture2D" uid="uid://8si1uwq8nf26" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_008.png" id="10_lxhru"]
+[ext_resource type="Texture2D" uid="uid://c66lwin266h6x" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_009.png" id="11_i4xi0"]
+[ext_resource type="Texture2D" uid="uid://s05wnp7wxmnt" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_010.png" id="12_xkoos"]
+[ext_resource type="Texture2D" uid="uid://dvvfimet8y7bq" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_011.png" id="13_wtbbq"]
+[ext_resource type="Texture2D" uid="uid://cv04n1onra8t8" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_012.png" id="14_0ge48"]
+[ext_resource type="Texture2D" uid="uid://dp08wc8rnhbc0" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_013.png" id="15_itke5"]
+[ext_resource type="Texture2D" uid="uid://748p7yndlek4" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_014.png" id="16_1v20h"]
+[ext_resource type="Texture2D" uid="uid://baf3pe8ehud60" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_015.png" id="17_4w101"]
+[ext_resource type="Texture2D" uid="uid://bucyin5fs5pqr" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_016.png" id="18_wu34o"]
+[ext_resource type="Texture2D" uid="uid://68j56qj7to7p" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_017.png" id="19_buqja"]
+[ext_resource type="Texture2D" uid="uid://c4vmryuvespk7" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_018.png" id="20_7of0x"]
+[ext_resource type="Texture2D" uid="uid://b0gvyovyckbat" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_019.png" id="21_mct6u"]
+[ext_resource type="Texture2D" uid="uid://celqwfqm8fis8" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_020.png" id="22_vmb4f"]
+[ext_resource type="Texture2D" uid="uid://yvnhvq5k1c2i" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_021.png" id="23_wx0a4"]
+[ext_resource type="Texture2D" uid="uid://c0r0l64wjpmt4" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_022.png" id="24_buh26"]
+[ext_resource type="Texture2D" uid="uid://1tahimr1ofd1" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_023.png" id="25_2hgod"]
+[ext_resource type="Texture2D" uid="uid://dwgfcxc0uxjdw" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_024.png" id="26_0k3ky"]
+[ext_resource type="Texture2D" uid="uid://dqcyplms4700k" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_025.png" id="27_d6p43"]
+[ext_resource type="Texture2D" uid="uid://cqfp85d5ob4fk" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_026.png" id="28_2mtrl"]
+[ext_resource type="Texture2D" uid="uid://b7760l3lvddrm" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_027.png" id="29_q3xo7"]
+[ext_resource type="Texture2D" uid="uid://dnnhlnr8v7uc3" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_028.png" id="30_ubnsi"]
+[ext_resource type="Texture2D" uid="uid://gvwix3l3g0w2" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_029.png" id="31_wxd07"]
+[ext_resource type="Texture2D" uid="uid://beaki8v0t0o0w" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_030.png" id="32_0m5p7"]
+[ext_resource type="Texture2D" uid="uid://3ppv58omn4r1" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_031.png" id="33_y18bf"]
+[ext_resource type="Texture2D" uid="uid://d0kcvu148tosm" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_032.png" id="34_355ln"]
+[ext_resource type="Texture2D" uid="uid://5mybixrvyhtc" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_033.png" id="35_blkuw"]
+[ext_resource type="Texture2D" uid="uid://bj4eqkxs7nquy" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_034.png" id="36_qcppe"]
+[ext_resource type="Texture2D" uid="uid://vlhdh7brqmll" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_035.png" id="37_qmcm5"]
+[ext_resource type="Texture2D" uid="uid://bu1eyo11gdjdl" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_036.png" id="38_e0wml"]
+[ext_resource type="Texture2D" uid="uid://bjfpe20qgehqn" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_037.png" id="39_u7lkc"]
+[ext_resource type="Texture2D" uid="uid://jqpw8s0ow5du" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_038.png" id="40_80tew"]
+[ext_resource type="Texture2D" uid="uid://b5mlfhhixaav6" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_039.png" id="41_hsm0m"]
+[ext_resource type="Texture2D" uid="uid://cgm6dohiqygrh" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_040.png" id="42_1r6dg"]
+[ext_resource type="Texture2D" uid="uid://6hi5jkm6si4" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_041.png" id="43_rcplg"]
+[ext_resource type="Texture2D" uid="uid://bfqo45ws51cm8" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_042.png" id="44_prj87"]
+[ext_resource type="Texture2D" uid="uid://cv8i4kvb4vxor" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_043.png" id="45_qhals"]
+[ext_resource type="Texture2D" uid="uid://b1t587nct7vg3" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_044.png" id="46_n4b6y"]
+[ext_resource type="Texture2D" uid="uid://58u716oru4h2" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_045.png" id="47_ogo51"]
+[ext_resource type="Texture2D" uid="uid://cvjmx0vc2auuy" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_046.png" id="48_7kqqy"]
+[ext_resource type="Texture2D" uid="uid://8wbwgru1q6v1" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_047.png" id="49_yc3mr"]
+[ext_resource type="Texture2D" uid="uid://dmovfahxmd5m3" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_048.png" id="50_1cvib"]
+[ext_resource type="Texture2D" uid="uid://bah2oexkfncls" path="res://art/ui_stuff/title/elly_animation/title_elly_sb_049.png" id="51_adnfg"]
+[ext_resource type="Texture2D" uid="uid://dhwrqjlpkawb3" path="res://art/ui_stuff/title/logo.png" id="52_64e2e"]
+[ext_resource type="Shader" path="res://shaders/dust.gdshader" id="54_s55bq"]
+[ext_resource type="FontFile" uid="uid://ce5umjhsiqsut" path="res://fonts/Valentine-Regular.ttf" id="57_gd2di"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ilmks"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_y0hpg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_60uir")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_khinw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_gyumn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_cfc2q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_jf6yu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_lbv4k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_bg356")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_lxhru")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_i4xi0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_xkoos")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_wtbbq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_0ge48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_itke5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_1v20h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_4w101")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_wu34o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_buqja")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_7of0x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_mct6u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_vmb4f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_wx0a4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_buh26")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_2hgod")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_0k3ky")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_d6p43")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_2mtrl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_q3xo7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_ubnsi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_wxd07")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_0m5p7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_y18bf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_355ln")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_blkuw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_qcppe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_qmcm5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_e0wml")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_u7lkc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_80tew")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_hsm0m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_1r6dg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_rcplg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_prj87")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_qhals")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_n4b6y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_ogo51")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_7kqqy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_yc3mr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_1cvib")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_adnfg")
+}],
+"loop": true,
+"name": &"default",
+"speed": 16.0
+}]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_g1rcn"]
+shader = ExtResource("54_s55bq")
+shader_parameter/time_factor = 1.0
+shader_parameter/size_factor = 2.0
+shader_parameter/fade_factor = 0.2
+
+[node name="title_screen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_uytce")
+
+[node name="TitleBackground" type="Sprite2D" parent="."]
+position = Vector2(602, 304.5)
+scale = Vector2(0.480234, 0.431152)
+texture = ExtResource("1_nd48o")
+metadata/_edit_lock_ = true
+
+[node name="Watercolor01" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.270588)
+position = Vector2(599, 284)
+scale = Vector2(0.533203, 0.533203)
+texture = ExtResource("2_ibm50")
+
+[node name="Watercolor02" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.392157)
+position = Vector2(612, 245)
+scale = Vector2(0.604492, 0.604492)
+texture = ExtResource("3_o85xi")
+
+[node name="SigilElly" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.282353)
+position = Vector2(905.875, 384)
+scale = Vector2(0.434692, 0.479736)
+texture = ExtResource("2_3mmyp")
+
+[node name="elly2" type="AnimatedSprite2D" parent="."]
+modulate = Color(0.729412, 0, 0.521569, 1)
+position = Vector2(831.625, 353)
+scale = Vector2(1.04826, 1.02153)
+sprite_frames = SubResource("SpriteFrames_ilmks")
+autoplay = "default"
+frame = 26
+frame_progress = 0.766239
+metadata/_edit_lock_ = true
+
+[node name="elly" type="AnimatedSprite2D" parent="."]
+position = Vector2(834, 353)
+scale = Vector2(1.02153, 1.02153)
+sprite_frames = SubResource("SpriteFrames_ilmks")
+autoplay = "default"
+frame = 26
+frame_progress = 0.766239
+metadata/_edit_lock_ = true
+
+[node name="Logo2" type="Sprite2D" parent="."]
+modulate = Color(0.4, 0, 0.282353, 1)
+position = Vector2(299.639, 428.656)
+scale = Vector2(0.479637, 0.471728)
+texture = ExtResource("52_64e2e")
+
+[node name="Logo" type="Sprite2D" parent="."]
+position = Vector2(300, 430)
+scale = Vector2(0.463034, 0.463034)
+texture = ExtResource("52_64e2e")
+metadata/_edit_lock_ = true
+
+[node name="DirectionalLight2D" type="DirectionalLight2D" parent="."]
+color = Color(0.988235, 0.6, 0.701961, 0.419608)
+energy = 0.4
+blend_mode = 2
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="."]
+material = SubResource("ShaderMaterial_g1rcn")
+position = Vector2(21, 18)
+amount = 36
+lifetime = 100.0
+gravity = Vector2(20, 20)
+initial_velocity_max = 60.61
+angular_velocity_max = 58.18
+scale_amount_min = 2.0
+scale_amount_max = 2.0
+
+[node name="CPUParticles2D2" type="CPUParticles2D" parent="."]
+material = SubResource("ShaderMaterial_g1rcn")
+position = Vector2(33, 150)
+amount = 36
+lifetime = 100.0
+gravity = Vector2(20, 20)
+initial_velocity_max = 60.61
+angular_velocity_max = 58.18
+scale_amount_min = 2.0
+scale_amount_max = 2.0
+
+[node name="CPUParticles2D3" type="CPUParticles2D" parent="."]
+material = SubResource("ShaderMaterial_g1rcn")
+position = Vector2(32, 273)
+amount = 36
+lifetime = 100.0
+gravity = Vector2(20, 20)
+initial_velocity_max = 60.61
+angular_velocity_max = 58.18
+scale_amount_min = 2.0
+scale_amount_max = 2.0
+
+[node name="press_to_continue" type="Button" parent="."]
+layout_mode = 0
+offset_left = 11.0
+offset_top = 23.0
+offset_right = 508.0
+offset_bottom = 93.0
+theme_override_colors/font_color = Color(0.403922, 0.00392157, 0.266667, 1)
+theme_override_colors/font_pressed_color = Color(0.980392, 0.796078, 0.839216, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("57_gd2di")
+theme_override_font_sizes/font_size = 60
+text = "Press to continue"
+flat = true
+
+[connection signal="pressed" from="press_to_continue" to="." method="_on_press_to_continue_pressed"]

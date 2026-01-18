@@ -1,0 +1,106 @@
+[gd_scene load_steps=10 format=3 uid="uid://duxt5qd3n7cnw"]
+
+[ext_resource type="Texture2D" uid="uid://dnkfpn2escnhf" path="res://art/ui_stuff/health_border_player.png" id="1_8jtlo"]
+[ext_resource type="Texture2D" uid="uid://blxdftd1qcnx4" path="res://art/ui_stuff/exp_gauge_background.png" id="2_55dwf"]
+[ext_resource type="Texture2D" uid="uid://bqp1by13r6py2" path="res://art/ui_stuff/exp_gauge.png" id="3_a1ecv"]
+[ext_resource type="Texture2D" uid="uid://cibowv2gv0tys" path="res://art/ui_stuff/exp_frame.png" id="4_5wdel"]
+[ext_resource type="FontFile" uid="uid://ce5umjhsiqsut" path="res://fonts/Valentine-Regular.ttf" id="5_chj8h"]
+[ext_resource type="Texture2D" uid="uid://by7uhmnhuv84g" path="res://art/ui_stuff/heal_new.png" id="6_7mn7v"]
+[ext_resource type="Texture2D" uid="uid://b4i52knta3l6b" path="res://art/ui_stuff/heal_used.png" id="7_dmaer"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kitil"]
+bg_color = Color(0.682353, 0.6, 0.6, 0.537255)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cg5lh"]
+bg_color = Color(0.296875, 0.355469, 0.820313, 1)
+
+[node name="elly_ui" type="Control"]
+y_sort_enabled = true
+layout_mode = 3
+anchors_preset = 0
+
+[node name="HealthBorderPlayer" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(359, 87)
+scale = Vector2(0.182131, 0.087804)
+texture = ExtResource("1_8jtlo")
+
+[node name="exp_progress_bar" type="TextureProgressBar" parent="."]
+z_index = 1
+y_sort_enabled = true
+layout_mode = 0
+offset_left = 43.0
+offset_top = 31.0
+offset_right = 203.0
+offset_bottom = 184.0
+fill_mode = 3
+nine_patch_stretch = true
+texture_under = ExtResource("2_55dwf")
+texture_progress = ExtResource("3_a1ecv")
+
+[node name="ExpFrame" type="Sprite2D" parent="."]
+position = Vector2(122, 106)
+scale = Vector2(0.0994952, 0.0994952)
+texture = ExtResource("4_5wdel")
+
+[node name="level_number" type="RichTextLabel" parent="."]
+z_index = 1
+y_sort_enabled = true
+layout_mode = 0
+offset_left = 46.0
+offset_top = 80.0
+offset_right = 195.0
+offset_bottom = 140.0
+theme_override_colors/default_color = Color(0.337255, 0.341176, 0.87451, 1)
+theme_override_fonts/normal_font = ExtResource("5_chj8h")
+theme_override_font_sizes/normal_font_size = 55
+bbcode_enabled = true
+text = "[center] 1 [/center]"
+
+[node name="heal_01" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 196.0
+offset_top = 138.0
+offset_right = 257.0
+offset_bottom = 194.0
+toggle_mode = true
+texture_normal = ExtResource("6_7mn7v")
+texture_pressed = ExtResource("7_dmaer")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="heal_02" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 255.0
+offset_top = 138.0
+offset_right = 316.0
+offset_bottom = 194.0
+toggle_mode = true
+texture_normal = ExtResource("6_7mn7v")
+texture_pressed = ExtResource("7_dmaer")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="heal_03" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 313.0
+offset_top = 138.0
+offset_right = 374.0
+offset_bottom = 194.0
+toggle_mode = true
+texture_normal = ExtResource("6_7mn7v")
+texture_pressed = ExtResource("7_dmaer")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="health_bar" type="ProgressBar" parent="."]
+z_index = 1
+y_sort_enabled = true
+layout_mode = 0
+offset_left = 218.0
+offset_top = 79.0
+offset_right = 519.0
+offset_bottom = 103.0
+theme_override_styles/background = SubResource("StyleBoxFlat_kitil")
+theme_override_styles/fill = SubResource("StyleBoxFlat_cg5lh")
+show_percentage = false

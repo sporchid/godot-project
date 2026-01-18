@@ -1,0 +1,103 @@
+{
+	
+	
+	"profiles": {
+		
+		"elly": {
+			
+			"full_name": "Elly Valentine",
+			"age": "26 years old",
+			"race": "Elf",
+			"title": "Romantic Necromancer",
+			"profile": "insert bio here",
+			
+		},
+		
+		"tyr": {
+			"full_name": "Tyr",
+			"age": "Many, many years",
+			"race": "Orc",
+			"title": "Handsome Beast of a Man",
+			"profile": "insert bio here",
+		},
+		
+		"emmeryn": {
+			"full_name": "Emmeryn Noelle",
+			"age": "20 years old",
+			"race": "Elf",
+			"title": "Starry-Eyed Necromancer",
+			"profile": "insert bio here",
+		},
+		
+		"drizella": {
+			"full_name": "Drizella Bane",
+			"age": "Many, many years",
+			"race": "Drow",
+			"title": "Motherly Spider Witch",
+			"profile": "insert bio here",
+		},
+		
+		"izzy_arty": {
+			"full_name": "Izzy and Arty Bane",
+			"age": "Both are around 10 years old",
+			"race": "Beastkin",
+			"title": "Lively Children",
+			"profile": "insert bio here",
+		},
+		
+		"desdemona": {
+			"full_name": "Desdemona Augustine",
+			"age": "29 years old",
+			"race": "Beastkin",
+			"title": "Steadfast Knight-to-be",
+			"profile": "insert bio here",
+		},
+		
+		"lucy": {
+			"full_name": "Lucille Smith",
+			"age": "19 years old",
+			"race": "Elf",
+			"title": "Cheerful Squire",
+			"profile": "insert bio here",
+		},
+		
+		"theo": {
+			"full_name": "Theo Bane",
+			"age": "20 years old",
+			"race": "Human",
+			"title": "Enterprising Rogue",
+			"profile": "insert bio here",
+		},
+		
+		"elaine": {
+			"full_name": "Elaine Noelle",
+			"age": "33 years old",
+			"race": "Elf",
+			"title": "Farming Auntie",
+			"profile": "insert bio here",
+		},
+		
+		"winston": {
+			"full_name": "Winston Noelle",
+			"age": "32 years old",
+			"race": "Human",
+			"title": "Supportive Cobbler",
+			"profile": "insert bio here",
+		},
+		
+		"sam": {
+			"full_name": "Samantha Colton",
+			"age": "22 years old",
+			"race": "Half-Elf",
+			"title": "Zealous Pyromaniac",
+			"profile": "insert bio here",
+		},
+		
+		
+		
+		
+	},
+	
+	
+	
+}

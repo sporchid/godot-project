@@ -1,0 +1,41 @@
+{
+	
+	"enemies": {
+		
+		"wedding_crasher_knight": {
+		
+		"damage": 8,
+		
+		"exp_reward": 100,
+		
+		"stats": {
+			"HP": 55,
+			"strength": 12,
+			"durability": 10,
+			"wisdom": 10,
+			"resistance": 10,
+		},
+	
+	},
+	
+		"undead_fox": {
+		
+		"damage": 10,
+		"durability_debuff": 3,
+		"exp_reward": 25,
+		
+		"stats": {
+			"HP": 25,
+			"strength": 11,
+			"durability": 15,
+			"wisdom": 9,
+			"resistance": 10,
+		},
+		
+		
+	},
+	
+	
+	}
+	
+}
